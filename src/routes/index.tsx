@@ -13,8 +13,8 @@ import afterImg from "@/assets/after.jpg";
 import techImg from "@/assets/tech.jpg";
 import { Reveal, Counter, BeforeAfter } from "@/components/site-ui";
 
-const WHATSAPP = "https://wa.me/919999999999?text=Hi%2C%20I%27d%20like%20to%20book%20a%20consultation";
-const PHONE = "tel:+919999999999";
+const WHATSAPP = "https://wa.me/919341749057?text=Hi%2C%20I%27d%20like%20to%20book%20a%20consultation";
+const PHONE = "tel:+919341749057";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/")({
           "@type": "Dentist",
           name: "Lumière Dental Studio",
           description: "Premium dental clinic offering implants, smile design, aligners and cosmetic dentistry.",
-          telephone: "+91-99999-99999",
+          telephone: "+91-9341749057",
           priceRange: "$$$",
           address: { "@type": "PostalAddress", addressCountry: "IN" },
         }),
@@ -92,7 +92,7 @@ function Nav() {
         </nav>
         <div className="hidden items-center gap-3 md:flex">
           <a href={PHONE} className="inline-flex items-center gap-2 text-sm font-medium text-navy hover:text-teal">
-            <Phone size={16} /> +91 99999 99999
+            <Phone size={16} /> +91 9341749057
           </a>
           <a href="#book" className="inline-flex items-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-medium text-white shadow-soft transition hover:bg-navy-soft hover:shadow-elegant">
             Book Appointment
@@ -600,7 +600,7 @@ function Contact() {
           <div className="mt-8 space-y-4">
             {[
               { icon: MapPin, title: "Address", value: "12, Marine Drive, Mumbai 400020" },
-              { icon: Phone, title: "Phone", value: "+91 99999 99999" },
+              { icon: Phone, title: "Phone", value: "+91 9341749057" },
               { icon: Mail, title: "Email", value: "care@lumieredental.in" },
               { icon: Clock, title: "Hours", value: "Mon – Sat · 9:30 AM – 8:30 PM" },
             ].map((c) => (
@@ -655,7 +655,7 @@ function Footer() {
         <div>
           <div className="text-xs tracking-widest text-white/50 uppercase">Contact</div>
           <ul className="mt-4 space-y-2 text-sm">
-            <li>+91 99999 99999</li>
+            <li>+91 9341749057</li>
             <li>care@lumieredental.in</li>
             <li>12, Marine Drive, Mumbai</li>
           </ul>
